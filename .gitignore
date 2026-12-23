@@ -1,0 +1,13 @@
+# Local data
+private/
+Threads.html
+Threads.html.part
+.mcp/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# System
+.DS_Store
